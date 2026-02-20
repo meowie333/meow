@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Official IQ Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background: #f4f4f4;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            width: 80%;
+            max-width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .result {
+            margin-top: 20px;
+            font-size: 18px;
+            color: red;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>🧠 Official Intelligence Test</h2>
+    <p>What is 2 + 2?</p>
+
+    <button onclick="fail()">4</button>
+    <button onclick="fail()">22</button>
+    <button onclick="fail()">Fish</button>
+
+    <div id="result" class="result">
+        ❌ Incorrect.<br><br>
+        Correct Answer: Still not you.<br><br>
+        Final Score: Emotionally confident though 😌
+    </div>
+</div>
+
+<script>
+    function fail() {
+        document.getElementById("result").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
